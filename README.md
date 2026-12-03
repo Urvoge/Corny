@@ -37,7 +37,7 @@ Every script also works on its own, without the loader:
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Urvoge/Corny/main/games/Bloxburg.lua"))()
 ```
 
-Replace `Bloxburg` with the file name from the table below.
+Replace `games/Bloxburg.lua` with the file from the table below. For Murder Mystery 2, use one of its four files, for example `games/MM2/GunAim.lua`.
 
 ## Supported games
 
@@ -62,6 +62,7 @@ Replace `Bloxburg` with the file name from the table below.
 
 - **Executor.** Corny was made for and tested with Volt. Other executors may work. If yours is missing a function a feature needs, that feature is greyed out and tells you what is missing; the rest of the menu still works.
 - **Not everything was finished.** Some games and features were still being worked on when development stopped, and some were never fully tested in game. Expect rough edges.
+- **Once per server.** The loader will not start Corny a second time while it is already running. To run it again, use Unload in Corny's settings (closing the window only hides it), or rejoin. In Murder Mystery 2 you can load more than one of its scripts, and they share one window.
 - **Server hops and teleports.** Features that move you to another server bring Corny back with them automatically, through the loader in this repository.
 - **Your settings** are saved in your executor's workspace folder, under `Corny v2`. Settings from earlier versions of Corny carry over.
 - **Website features.** The few features that used Corny's website, such as shared build libraries, may stop working once the site goes offline. Everything else runs entirely in your game.
