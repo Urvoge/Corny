@@ -33846,7 +33846,7 @@ function Dragger._install(self: Dragger): (boolean, string?)
 		local checked, hooked = try(isHooked, fn)
 		if checked and hooked == true then
 			return false,
-				"another script hooked the game's structure dragger first (ultrabuild or Cornyv2?) - rejoin to use Corny's"
+				"another script hooked the game's structure dragger first - rejoin to use Corny's"
 		end
 	end
 	local original: any = nil
@@ -44959,7 +44959,7 @@ function WireGate._install(self: WireGate): (boolean, string?)
 		local checked, hooked = try(isHooked, fn)
 		if checked and hooked == true then
 			return false,
-				"another script hooked the game's wire tool first (ultrabuild or Cornyv2?) - rejoin to use Corny's"
+				"another script hooked the game's wire tool first - rejoin to use Corny's"
 		end
 	end
 	local original: any = nil
@@ -49757,7 +49757,7 @@ function Storage.build(host: CornyHost, files: Vault): VeyraPage
 	pc:button("Save a sample for the PC check", function(): ()
 		local ok, why = files:saveSample()
 		local text = if ok
-			then "Saved. On your PC: py tools/vault/vault.py check-sample --game <KEY> (add --dev for a test build)"
+			then "Saved."
 			else `Not saved: {why}`
 		Ui.set(sample, text, if ok then Ui.palette.good else Ui.palette.bad)
 		Storage.log.info(text)

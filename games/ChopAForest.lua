@@ -30192,7 +30192,7 @@ function Storage.build(host: CornyHost, files: Vault): VeyraPage
 	pc:button("Save a sample for the PC check", function(): ()
 		local ok, why = files:saveSample()
 		local text = if ok
-			then "Saved. On your PC: py tools/vault/vault.py check-sample --game <KEY> (add --dev for a test build)"
+			then "Saved."
 			else `Not saved: {why}`
 		Ui.set(sample, text, if ok then Ui.palette.good else Ui.palette.bad)
 		Storage.log.info(text)

@@ -74344,7 +74344,7 @@ function Storage.build(host: CornyHost, files: Vault): VeyraPage
 	pc:button("Save a sample for the PC check", function(): ()
 		local ok, why = files:saveSample()
 		local text = if ok
-			then "Saved. On your PC: py tools/vault/vault.py check-sample --game <KEY> (add --dev for a test build)"
+			then "Saved."
 			else `Not saved: {why}`
 		Ui.set(sample, text, if ok then Ui.palette.good else Ui.palette.bad)
 		Storage.log.info(text)
@@ -81757,7 +81757,7 @@ function AutoCook.loop(run: any): string
 			return `Stopped: {run.mushStreak} dishes in a row came out as {AutoCook.name(tonumber(run.cooking.FAIL_DISH) or 0)}`
 		end
 		if run.addProblem ~= nil then
-			AutoCook.log.warn(`stopping: {run.addProblem} (LEARNINGS.md, Auto Cook, live question 1)`)
+			AutoCook.log.warn(`stopping: {run.addProblem}`)
 			return "Stopped: the oven did not take the next ingredient"
 		end
 
